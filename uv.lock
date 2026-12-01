@@ -9,7 +9,7 @@ resolution-markers = [
 
 [[package]]
 name = "aioquic"
-version = "1.8.0"
+version = "1.9.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "certifi" },
@@ -18,19 +18,19 @@ dependencies = [
     { name = "pyopenssl" },
     { name = "service-identity" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/bc/44/8af27698f92247b1e76380220f9364f91c04c89a7c98fb52e8a9416434bb/aioquic-1.8.0.tar.gz", hash = "sha256:a17bf2347cb9f92c5ccb93fd88be65550e47db2a76e086602b226259f814b111", size = 252834, upload-time = "2026-11-12T23:14:32.198Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ed/8a/ed5adaed91ecd7f7f6f9f7faf683ba5aef60e284db425904efc1afb755f2/aioquic-1.9.1.tar.gz", hash = "sha256:cba2660ebf9619703bc3f23b0a9dda52067ad94fcc4eb18c6ad9de30e49cf010", size = 292880, upload-time = "2026-11-22T23:05:48.176Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/81/65/2e4f226e19b5a86e66dff5918043bb903015213e4efd7b84ac39c58ce95f/aioquic-1.8.0-cp311-abi3-macosx_10_9_x86_64.whl", hash = "sha256:90d1a379ff0057a84863ba7d886af7f49eedfd1a14def5ba5a3ba719ab99c37f", size = 124728, upload-time = "2026-11-12T23:14:20.604Z" },
-    { url = "https://files.pythonhosted.org/packages/df/4d/e75614a017e611f23a8d97b502347b645898a11149dd64bc812beac0d81c/aioquic-1.8.0-cp311-abi3-macosx_11_0_arm64.whl", hash = "sha256:3da2c9609cd7299ee2965ff4b0df7a5d50ebe4eacd0cf50f8243686612c2d801", size = 125197, upload-time = "2026-11-12T23:14:22.054Z" },
-    { url = "https://files.pythonhosted.org/packages/cd/db/92a0d091f2e8d8af493c96cbd31f1c1b07ac045b37b569124e8667b9bdcf/aioquic-1.8.0-cp311-abi3-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl", hash = "sha256:d9de93041c7749f1a93dbc0367408572ed76d710566fd7d74241ce7f69388350", size = 132278, upload-time = "2026-11-12T23:14:23.181Z" },
-    { url = "https://files.pythonhosted.org/packages/18/4c/a508df5fac79c056d38f83fde41db713f6d3b626c2d0643a41bcce2d203e/aioquic-1.8.0-cp311-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:a4b57b3235014074fd7316dae5f4ee08cf46fa9b9c7bdf8718c3f310aaff9155", size = 134748, upload-time = "2026-11-12T23:14:24.177Z" },
-    { url = "https://files.pythonhosted.org/packages/a3/c9/94271b69037d62fdba051459d8676a56631b7dfbafee6916ea7db191230a/aioquic-1.8.0-cp311-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:ac365806f09cba9127fe716f570219bf1fb7d733e847eef7535ade5c08aed721", size = 133334, upload-time = "2026-11-12T23:14:25.102Z" },
-    { url = "https://files.pythonhosted.org/packages/32/b6/3beb3dfe0e5b68236e43a465f72adc90bcdf3c8da8b6e4e818d630b5ed11/aioquic-1.8.0-cp311-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:eb44d2276ad670e8608bc2f2a926afc8e06f62de87275afb56d7ed8aa8a4f298", size = 134448, upload-time = "2026-11-12T23:14:26.203Z" },
-    { url = "https://files.pythonhosted.org/packages/f6/ba/b81c987d46985680745e071af2d5d1aa2729f8ad83f741db9ad09b5d45f7/aioquic-1.8.0-cp311-abi3-musllinux_1_2_i686.whl", hash = "sha256:78616046a99831c55ca3aac3405b6353e79a923c67a6e5b1dd134585cfcc8e66", size = 132880, upload-time = "2026-11-12T23:14:27.242Z" },
-    { url = "https://files.pythonhosted.org/packages/79/09/699ebd0faf9ef1ce31a8103650155a9063a2e49b672074ace750bbf71122/aioquic-1.8.0-cp311-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:b2acf9f4b7214502792d3430a341907f872cedd25042430f2c4138f9b7092d87", size = 133562, upload-time = "2026-11-12T23:14:28.182Z" },
-    { url = "https://files.pythonhosted.org/packages/55/9f/2eeeae9c9b7daf355081f28f8c681fd8604707127c6630a51b3b9b1c5548/aioquic-1.8.0-cp311-abi3-win32.whl", hash = "sha256:14c8f0e4d7a74ee6ba3ade9434601f21ab8d6f9948f602efddbfc082d2bbb385", size = 126854, upload-time = "2026-11-12T23:14:29.31Z" },
-    { url = "https://files.pythonhosted.org/packages/e2/87/71e24b2196e8fced4f2ed54f8ed3813aa87e381653511250050f0d9f642f/aioquic-1.8.0-cp311-abi3-win_amd64.whl", hash = "sha256:6fd3cd612aa739be38ab15005e596087cfc0ecbbe935a0343dc82f8b60532669", size = 127343, upload-time = "2026-11-12T23:14:30.267Z" },
-    { url = "https://files.pythonhosted.org/packages/f5/5b/14240fa63e6ee5e96f65899286f8614433812d5ab1640021923b196bab8b/aioquic-1.8.0-cp311-abi3-win_arm64.whl", hash = "sha256:12333f99f7493af4bc6b9af24f5ac45ae993a2780b9c469c38bdf4461189d5db", size = 127050, upload-time = "2026-11-12T23:14:31.347Z" },
+    { url = "https://files.pythonhosted.org/packages/b9/d3/09ae96652c277c14805fa6595e03f476dadf2a048129bd69e07e7f3e0c75/aioquic-1.9.1-cp310-abi3-macosx_10_9_x86_64.whl", hash = "sha256:835bd7c940770c6980ed39a47520e4037242fb10d67fe97e2501783cdb14979a", size = 135149, upload-time = "2026-11-22T23:05:37.107Z" },
+    { url = "https://files.pythonhosted.org/packages/b3/59/1bf291f64391dd60d7c6a27480493f5566c4bd726a77dd166a13df431fa4/aioquic-1.9.1-cp310-abi3-macosx_11_0_arm64.whl", hash = "sha256:47032142b6c4a1ca214eceb6c4d404fb98755f23659dcba8835fcbb70f285996", size = 135611, upload-time = "2026-11-22T23:05:38.319Z" },
+    { url = "https://files.pythonhosted.org/packages/94/15/5286499879cad7c10a3b4b48b9cac1f4ad8732d3112a573c84ae40de9a90/aioquic-1.9.1-cp310-abi3-manylinux1_i686.manylinux_2_28_i686.manylinux_2_5_i686.whl", hash = "sha256:7033d7ca1dd4173d3282a6000f6192c537254b3a143e2fa2116f6624d4f7bcc1", size = 142558, upload-time = "2026-11-22T23:05:39.311Z" },
+    { url = "https://files.pythonhosted.org/packages/0e/85/b3037585dbf561e29aa0170b0b5d6eb20aa4916ab1b3d33b960f61d6d0b9/aioquic-1.9.1-cp310-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:353b699d8a72ea1a92063167c14c91c4d11eb83518d8b82062b9c710dae6c670", size = 145034, upload-time = "2026-11-22T23:05:40.144Z" },
+    { url = "https://files.pythonhosted.org/packages/79/a4/60d6dc8603f78fde7f62b9ba24a90a8a496aee6687bce39eb3dcfdc04b20/aioquic-1.9.1-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:8774dfeae20cbc1d476c816d3fc593751fd540d48293881709e202cbe37aa3a7", size = 143601, upload-time = "2026-11-22T23:05:41.118Z" },
+    { url = "https://files.pythonhosted.org/packages/3b/01/786f1e0ffbfdf021c3d161cca850c725a5233457525a9062b82a63d27875/aioquic-1.9.1-cp310-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:939b2497ae46aae451e7734a072d24adb82d8767b6709c457156b53a6d7a511a", size = 144708, upload-time = "2026-11-22T23:05:42.196Z" },
+    { url = "https://files.pythonhosted.org/packages/b5/42/d785b1da096eeee47a233be4ce65f3a2627ae194388ea1e7d07f1ce9e48a/aioquic-1.9.1-cp310-abi3-musllinux_1_2_i686.whl", hash = "sha256:11f42f029c4b6174a4e367275b03c9a9aac3749981b6fe1e2f58c4c9bcc525e2", size = 143168, upload-time = "2026-11-22T23:05:43.072Z" },
+    { url = "https://files.pythonhosted.org/packages/26/cd/2acba34563c265c11e6550f2dd77316a70bd2be5de05a4be8be9f7aa482a/aioquic-1.9.1-cp310-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:d1a9e7ec5779f8ff1bd273fdaaebaa6da04c50aa47b082c4a678d559dce4eafb", size = 143852, upload-time = "2026-11-22T23:05:44.061Z" },
+    { url = "https://files.pythonhosted.org/packages/52/c0/ae20387fadc0e9514b7a608fb12b37ea2b706ce4a098fa1694e70e0f8513/aioquic-1.9.1-cp310-abi3-win32.whl", hash = "sha256:18187f734cd7c3e40ed268e0fa02db14826e92593aac309f8c5c23d57c6c8644", size = 137432, upload-time = "2026-11-22T23:05:45.082Z" },
+    { url = "https://files.pythonhosted.org/packages/ab/42/47222f73228fead3f9786530278deeffc1a9c662f6a81f7120019c2ca986/aioquic-1.9.1-cp310-abi3-win_amd64.whl", hash = "sha256:15ae0435d3d71e173a16b3d4b34b3e2967447145ff13d6678f66cca43082da14", size = 137960, upload-time = "2026-11-22T23:05:46.114Z" },
+    { url = "https://files.pythonhosted.org/packages/f0/04/66943be83c6365e46a57e4b6d5a059a7bbae6902f07a341a0b3a8d6eb1ed/aioquic-1.9.1-cp310-abi3-win_arm64.whl", hash = "sha256:b4b32af317272f605abcdb9c449d58a558b0f8f349ee7ad622616f39b2e4353a", size = 137856, upload-time = "2026-11-22T23:05:47.138Z" },
 ]
 
 [[package]]
@@ -1137,7 +1137,7 @@ tox = [
 
 [package.metadata]
 requires-dist = [
-    { name = "aioquic", specifier = "<=1.8.0,>=1.8.0" },
+    { name = "aioquic", specifier = ">=1.8.0,<=1.9.1" },
     { name = "argon2-cffi", specifier = ">=23.1.0,<=25.1.0" },
     { name = "asgiref", specifier = ">=3.2.10,<=3.13.0" },
     { name = "backports-zstd", marker = "python_full_version < '3.14'", specifier = "<=1.7.0,>=1.7.0" },
